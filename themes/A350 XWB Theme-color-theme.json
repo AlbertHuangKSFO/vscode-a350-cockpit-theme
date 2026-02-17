@@ -1,0 +1,89 @@
+{
+	"name": "A350 XWB Theme",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#1A1B23",
+		"editor.foreground": "#D4D4D4",
+		"sideBar.background": "#14151B",
+		"activityBar.background": "#14151B",
+		"panel.background": "#1A1B23",
+		"terminal.background": "#1A1B23",
+		"editorWidget.background": "#1A1B23",
+		
+		"statusBar.background": "#00FFFF",
+		"statusBar.foreground": "#000000",
+		"statusBar.debuggingBackground": "#FFB300",
+		
+		"editorCursor.foreground": "#00FFFF",
+		"editorLineNumber.foreground": "#4A5260",
+		"editorLineNumber.activeForeground": "#00FFFF",
+		
+		"editor.selectionBackground": "#264F78",
+		"editor.lineHighlightBackground": "#23252D",
+		"editor.findMatchBackground": "#68217A",
+		
+		"diffEditor.insertedTextBackground": "#20663850",
+		"diffEditor.removedTextBackground": "#80202050",
+
+		"titleBar.activeBackground": "#1A1B23",
+		"titleBar.activeForeground": "#CCCCCC",
+		"titleBar.inactiveBackground": "#1A1B23",
+		"titleBar.inactiveForeground": "#666666"
+	},
+	"tokenColors": [
+		{
+			"name": "Logic & Functions (Cyan Normal)",
+			"scope": [
+				"keyword",
+				"storage",
+				"entity.name.function",
+				"support.function",
+				"variable.language"
+			],
+			"settings": {
+				"foreground": "#00FFFF",
+				"fontStyle": ""
+			}
+		},
+		{
+			"name": "Strings / Data (Green)",
+			"scope": [
+				"string",
+				"string.quoted"
+			],
+			"settings": {
+				"foreground": "#42F56C"
+			}
+		},
+		{
+			"name": "Numbers / Alerts (Amber)",
+			"scope": [
+				"constant.numeric",
+				"constant.language"
+			],
+			"settings": {
+				"foreground": "#FFB300"
+			}
+		},
+		{
+			"name": "Comments (Grey Italic)",
+			"scope": [
+				"comment",
+				"punctuation.definition.comment"
+			],
+			"settings": {
+				"foreground": "#6E7681",
+				"fontStyle": "italic"
+			}
+		},
+		{
+			"name": "Parameters (White)",
+			"scope": [
+				"variable.parameter"
+			],
+			"settings": {
+				"foreground": "#D4D4D4"
+			}
+		}
+	]
+}

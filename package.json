@@ -1,0 +1,21 @@
+{
+  "name": "a350-xwb",
+  "displayName": "A350 XWB",
+  "description": "A quiet dark cockpit theme inspired by Airbus A350 avionics.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.109.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "A350 XWB Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/A350 XWB Theme-color-theme.json"
+      }
+    ]
+  }
+}
