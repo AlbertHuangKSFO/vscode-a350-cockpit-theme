@@ -1,0 +1,73 @@
+{
+    "editor.fontFamily": "'B612 Mono', 'Consolas', 'Courier New', monospace",
+    "editor.fontLigatures": true,
+    "editor.fontSize": 13,
+    "editor.lineHeight": 24,
+    "editor.minimap.enabled": false,
+    "editor.renderWhitespace": "none",
+    "editor.cursorStyle": "block",
+    "window.commandCenter": true,
+    "editor.inlayHints.enabled": "off",
+    "workbench.colorCustomizations": {
+      "editor.background": "#1A1B23",
+      "sideBar.background": "#14151B",
+      "activityBar.background": "#14151B",
+      "panel.background": "#1A1B23",
+      "terminal.background": "#1A1B23",
+      "editorWidget.background": "#1A1B23",
+      "statusBar.background": "#00FFFF",
+      "statusBar.foreground": "#000000",
+      "statusBar.debuggingBackground": "#FFB300",
+      "editorCursor.foreground": "#00FFFF",
+      "editorLineNumber.foreground": "#4A5260",
+      "editorLineNumber.activeForeground": "#00FFFF",
+      "editor.selectionBackground": "#264F78",
+      "editor.lineHighlightBackground": "#23252D",
+      "editor.findMatchBackground": "#68217A",
+      "diffEditor.insertedTextBackground": "#20663850",
+      "diffEditor.removedTextBackground": "#80202050"
+    },
+    "editor.tokenColorCustomizations": {
+      "textMateRules": [
+        {
+          "scope": [
+            "keyword",
+            "storage",
+            "entity.name.function",
+            "support.function",
+            "variable.language"
+          ],
+          "settings": {
+            "foreground": "#00FFFF"
+          }
+        },
+        {
+          "scope": ["string", "string.quoted"],
+          "settings": {
+            "foreground": "#42F56C"
+          }
+        },
+        {
+          "scope": ["constant.numeric", "constant.language"],
+          "settings": {
+            "foreground": "#FFB300"
+          }
+        },
+        {
+          "scope": ["comment", "punctuation.definition.comment"],
+          "settings": {
+            "foreground": "#6E7681",
+            "fontStyle": "italic"
+          }
+        },
+        {
+          "scope": ["variable.parameter"],
+          "settings": {
+            "foreground": "#D4D4D4"
+          }
+        }
+      ]
+    },
+    "workbench.activityBar.location": "side",
+    "files.autoSave": "afterDelay"
+  }
