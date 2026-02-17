@@ -26,22 +26,7 @@ To get the full immersion, add this to your settings.json:
 
 {
   "editor.fontFamily": "'B612 Mono', monospace",
-  "editor.lineHeight": 25,
+  "editor.lineHeight": 23,
   "editor.renderWhitespace": "none",
   "workbench.activityBar.location": "side"
 }
-
-
-🚀 Installation
-
-Open Extensions sidebar in VS Code.
-
-Search for A350 XWB.
-
-Click Install.
-
-🤝 Contributing
-
-Issues and Pull Requests are welcome! Feel free to fork and customize your own cockpit.
-
-"Fly your code like you fly an A350."
